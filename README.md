@@ -9,9 +9,9 @@ This keyboard has a custom layout (cool, right?) with a custom case and custom k
 
 Runs on 4,000 mA LiPo battery, rechargable by built-in USB-C port
 
-uses rotary encoder with OLED to control brightness, volume, and RGB status.
+Uses rotary encoder with OLED to control brightness, volume, and RGB status.
 
-
+# Design
 I started with the PCB (obviously) which honestly wasn't all that hard. The only actually annoying part would be the routing, but I used a KiCAD plugin called FreeRouting that autoroutes all the wires for me. It saved so much time!
 <img width="1134" height="452" alt="image" src="https://github.com/user-attachments/assets/6c3608f0-0ddd-4fca-9cb6-a145662354b0" />
 
